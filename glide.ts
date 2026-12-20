@@ -59,7 +59,7 @@ glide.keymaps.set("normal", ":", "commandline_show");
 // ---- TAB SEARCH ----
 
 // Space + t = Tab command
-glide.keymaps.set("normal", "<leader>t", "tab");
+glide.keymaps.set("normal", "<leader>t", "tab_new");
 
 // ---- CONFIG RELOAD ----
 
